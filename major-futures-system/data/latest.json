@@ -270,6 +270,6 @@
   "data_health": {
     "status": "stale_fallback",
     "warning": "Live Binance Futures public data refresh failed; using committed snapshot. Error: HTTP Error 451: ",
-    "checked_at": "2026-11-29T03:40:05Z"
+    "checked_at": "2026-11-30T04:06:56Z"
   }
 }
