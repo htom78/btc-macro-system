@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T18:07:10+00:00",
+  "generated_at": "2026-12-03T22:02:53+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
-    "score": -9,
+    "score": -8,
     "confidence": "medium-low",
     "action": "核心仓不动，战术仓暂停买回，等待 ETF/趋势修复。",
     "score_formula": "天 + 地 + 人"
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.78% / 10Y real yield 2.78%; 13周变化 0.34百分点 / 13w delta 0.34 pp"
+          "detail": "10年期实际收益率 2.91% / 10Y real yield 2.91%; 13周变化 0.46百分点 / 13w delta 0.46 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,13 +46,13 @@
           "name": "Risk appetite",
           "score": -1,
           "stance": "hostile",
-          "detail": "VIX 19.26; 高收益债利差13周变化 0.86百分点 / HY OAS 13w delta 0.86 pp"
+          "detail": "VIX 18.38; 高收益债利差13周变化 0.82百分点 / HY OAS 13w delta 0.82 pp"
         },
         {
           "name": "BTC trend",
           "score": -1,
           "stance": "hostile",
-          "detail": "价格 $59,617 / Price $59,617; 200日均线 $71,403 / 200d MA $71,403"
+          "detail": "价格 $58,889 / Price $58,889; 200日均线 $71,306 / 200d MA $71,306"
         },
         {
           "name": "Fiscal pressure",
@@ -66,7 +66,7 @@
       "id": "earth",
       "name": "地",
       "en": "Market structure",
-      "score": -3,
+      "score": -2,
       "stance": "hostile",
       "detail": "trend, washout, ETF flow, and reserved derivatives inputs",
       "inputs": [
@@ -82,13 +82,13 @@
         },
         {
           "name": "RSI washout",
-          "score": 0,
-          "detail": "RSI14 34.1"
+          "score": 1,
+          "detail": "RSI14 24.5"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-26.8% from 30d high"
+          "detail": "-33.5% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 190.5 days old"
+          "detail": "snapshot is 191.7 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-02",
-    "price": 59411.91,
-    "ma95": 76346.15831578948,
-    "ma200": 71285.4804,
+    "date": "2026-12-03",
+    "price": 53918.66,
+    "ma95": 76090.34989473685,
+    "ma200": 71165.24015,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 34.13300927893157,
-    "atr14": 2996.093571428571,
+    "rsi14": 24.497205866309073,
+    "atr14": 3466.7285714285713,
     "high_30d": 81130.79,
-    "low_30d": 55111.0,
-    "drawdown_from_30d_high": -0.2677020647771332
+    "low_30d": 50730.05,
+    "drawdown_from_30d_high": -0.3354106375643574
   },
   "market_structure": {
     "schema_version": 1,
