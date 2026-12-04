@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-03T22:02:53.391259+00:00",
+  "generated_at": "2026-12-04T11:29:50.571568+00:00",
   "start_date": "2014-01-01",
   "fetch_errors": {},
   "indicators": {
     "btc": {
-      "date": "2026-12-03",
-      "price": 58889.21,
-      "change_30d": -0.23196365231288463,
-      "change_90d": -0.27541376656025973,
-      "change_365d": -0.35513680558148686,
-      "ma200": 71306.42365,
+      "date": "2026-12-04",
+      "price": 52926.48,
+      "change_30d": -0.31542737155907585,
+      "change_90d": -0.3357339536072246,
+      "change_365d": -0.4337485014948942,
+      "ma200": 71184.0088,
       "above_ma200": false
     },
     "inflation": {
       "cpi_date": "2026-10-01",
       "cpi_yoy": 0.04080556369412025,
       "cpi_3m_annualized": 0.057232351034130824,
-      "breakeven_10y": 2.16,
-      "breakeven_10y_date": "2026-12-02"
+      "breakeven_10y": 2.13,
+      "breakeven_10y_date": "2026-12-03"
     },
     "policy_rates": {
       "fedfunds": 3.88,
@@ -27,8 +27,8 @@
       "real_yield_10y": 2.91,
       "real_yield_10y_date": "2026-12-02",
       "real_yield_13w_delta": 0.45999999999999996,
-      "yield_curve_10y2y": 0.21,
-      "yield_curve_10y2y_date": "2026-12-02"
+      "yield_curve_10y2y": 0.22,
+      "yield_curve_10y2y_date": "2026-12-03"
     },
     "liquidity": {
       "m2_date": "2026-10-01",
@@ -90,7 +90,7 @@
       "name": "BTC trend",
       "score": -1,
       "stance": "hostile",
-      "detail": "价格 $58,889 / Price $58,889; 200日均线 $71,306 / 200d MA $71,306"
+      "detail": "价格 $52,926 / Price $52,926; 200日均线 $71,184 / 200d MA $71,184"
     },
     {
       "name": "Fiscal pressure",
@@ -118,7 +118,7 @@
         "pairs": 152
       },
       "90": {
-        "correlation": -0.12406496146488999,
+        "correlation": -0.12527259920816872,
         "pairs": 152
       }
     },
@@ -132,11 +132,11 @@
         "pairs": 154
       },
       "60": {
-        "correlation": -0.12239627202991829,
+        "correlation": -0.12162950657344872,
         "pairs": 154
       },
       "90": {
-        "correlation": 0.006314797120029497,
+        "correlation": 0.004029270758391002,
         "pairs": 154
       }
     },
@@ -146,15 +146,15 @@
         "pairs": 3229
       },
       "30": {
-        "correlation": 0.035955291274206665,
+        "correlation": 0.036669752871842494,
         "pairs": 3229
       },
       "60": {
-        "correlation": -0.05560149061365823,
+        "correlation": -0.0559735664294073,
         "pairs": 3229
       },
       "90": {
-        "correlation": -0.015774913130769598,
+        "correlation": -0.016052573071574348,
         "pairs": 3229
       }
     },
@@ -164,52 +164,52 @@
         "pairs": 3229
       },
       "30": {
-        "correlation": 0.04313010825192406,
+        "correlation": 0.043261580591055296,
         "pairs": 3229
       },
       "60": {
-        "correlation": -0.04667801878176839,
+        "correlation": -0.04710462392657591,
         "pairs": 3229
       },
       "90": {
-        "correlation": -0.02859902405150352,
+        "correlation": -0.028558048317374293,
         "pairs": 3229
       }
     },
     "T10YIE": {
       "0": {
-        "correlation": 0.056216164231931404,
-        "pairs": 3229
+        "correlation": 0.05630776068193909,
+        "pairs": 3230
       },
       "30": {
-        "correlation": -0.005723415712615613,
-        "pairs": 3229
+        "correlation": -0.004656715679370557,
+        "pairs": 3230
       },
       "60": {
-        "correlation": -0.0234333151459366,
-        "pairs": 3229
+        "correlation": -0.02339161378683249,
+        "pairs": 3230
       },
       "90": {
-        "correlation": 0.018115947955701112,
-        "pairs": 3229
+        "correlation": 0.017565118502325606,
+        "pairs": 3230
       }
     },
     "T10Y2Y": {
       "0": {
-        "correlation": 0.005364777643152608,
-        "pairs": 3229
+        "correlation": 0.0053345336208168,
+        "pairs": 3230
       },
       "30": {
-        "correlation": 0.008378642785029608,
-        "pairs": 3229
+        "correlation": 0.00878563274309829,
+        "pairs": 3230
       },
       "60": {
-        "correlation": -0.03614747488635748,
-        "pairs": 3229
+        "correlation": -0.03656149072374752,
+        "pairs": 3230
       },
       "90": {
-        "correlation": -0.00013005585410529125,
-        "pairs": 3229
+        "correlation": -0.00014974247587131167,
+        "pairs": 3230
       }
     },
     "M2SL": {
@@ -226,7 +226,7 @@
         "pairs": 153
       },
       "90": {
-        "correlation": 0.056678264556944725,
+        "correlation": 0.05649811532698754,
         "pairs": 153
       }
     },
@@ -236,15 +236,15 @@
         "pairs": 674
       },
       "30": {
-        "correlation": 0.026543851835221746,
+        "correlation": 0.026580813014247855,
         "pairs": 674
       },
       "60": {
-        "correlation": -0.010794708530047957,
+        "correlation": -0.010762976808865038,
         "pairs": 674
       },
       "90": {
-        "correlation": -0.029832006998899686,
+        "correlation": -0.029739759909401958,
         "pairs": 674
       }
     },
@@ -254,15 +254,15 @@
         "pairs": 3213
       },
       "30": {
-        "correlation": -0.0020300361719575726,
+        "correlation": -0.0011771050139813878,
         "pairs": 3213
       },
       "60": {
-        "correlation": -0.016856354604548637,
+        "correlation": -0.016579773599414364,
         "pairs": 3213
       },
       "90": {
-        "correlation": -0.0025519292986348496,
+        "correlation": -0.0021848031701479603,
         "pairs": 3213
       }
     },
@@ -272,15 +272,15 @@
         "pairs": 3282
       },
       "30": {
-        "correlation": -0.015054653523499486,
+        "correlation": -0.012868226087818133,
         "pairs": 3282
       },
       "60": {
-        "correlation": -0.019070347649400108,
+        "correlation": -0.019177576133859932,
         "pairs": 3282
       },
       "90": {
-        "correlation": 0.017956266431796184,
+        "correlation": 0.01743457682575147,
         "pairs": 3282
       }
     },
@@ -290,15 +290,15 @@
         "pairs": 785
       },
       "30": {
-        "correlation": -0.04109529072324571,
+        "correlation": -0.03508375021633504,
         "pairs": 785
       },
       "60": {
-        "correlation": -0.03369149379586062,
+        "correlation": -0.03470938774930876,
         "pairs": 785
       },
       "90": {
-        "correlation": -0.047939462998445315,
+        "correlation": -0.04751724280789237,
         "pairs": 785
       }
     },
@@ -361,8 +361,8 @@
   "history": {
     "enabled": true,
     "path": "data/history/observations.jsonl",
-    "count": 142,
+    "count": 143,
     "first_market_date": "2026-05-24",
-    "last_market_date": "2026-12-03"
+    "last_market_date": "2026-12-04"
   }
 }
