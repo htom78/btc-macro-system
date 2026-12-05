@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T11:29:50+00:00",
+  "generated_at": "2026-12-05T04:13:05+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.91% / 10Y real yield 2.91%; 13周变化 0.46百分点 / 13w delta 0.46 pp"
+          "detail": "10年期实际收益率 2.95% / 10Y real yield 2.95%; 13周变化 0.53百分点 / 13w delta 0.53 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": -1,
           "stance": "hostile",
-          "detail": "VIX 18.38; 高收益债利差13周变化 0.82百分点 / HY OAS 13w delta 0.82 pp"
+          "detail": "VIX 18.46; 高收益债利差13周变化 0.83百分点 / HY OAS 13w delta 0.83 pp"
         },
         {
           "name": "BTC trend",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 1,
-          "detail": "RSI14 24.7"
+          "detail": "RSI14 12.4"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-37.0% from 30d high"
+          "detail": "-41.6% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 192.2 days old"
+          "detail": "snapshot is 192.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-04",
-    "price": 50918.56,
-    "ma95": 75787.08568421053,
-    "ma200": 71029.28975,
+    "date": "2026-12-05",
+    "price": 44563.46,
+    "ma95": 75383.81021052631,
+    "ma200": 70840.9071,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 24.65155815731744,
-    "atr14": 3368.397142857142,
-    "high_30d": 80838.32,
-    "low_30d": 50001.0,
-    "drawdown_from_30d_high": -0.3701185279456576
+    "rsi14": 12.433094899965454,
+    "atr14": 3755.7057142857134,
+    "high_30d": 76306.26,
+    "low_30d": 41679.0,
+    "drawdown_from_30d_high": -0.4159920824320311
   },
   "market_structure": {
     "schema_version": 1,

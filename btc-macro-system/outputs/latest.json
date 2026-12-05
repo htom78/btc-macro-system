@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:29:50.571568+00:00",
+  "generated_at": "2026-12-05T04:13:04.941033+00:00",
   "start_date": "2014-01-01",
   "fetch_errors": {},
   "indicators": {
@@ -16,19 +16,19 @@
       "cpi_date": "2026-10-01",
       "cpi_yoy": 0.04080556369412025,
       "cpi_3m_annualized": 0.057232351034130824,
-      "breakeven_10y": 2.13,
-      "breakeven_10y_date": "2026-12-03"
+      "breakeven_10y": 2.11,
+      "breakeven_10y_date": "2026-12-04"
     },
     "policy_rates": {
       "fedfunds": 3.88,
       "fedfunds_date": "2026-11-01",
-      "ten_year": 5.07,
-      "ten_year_date": "2026-12-02",
-      "real_yield_10y": 2.91,
-      "real_yield_10y_date": "2026-12-02",
-      "real_yield_13w_delta": 0.45999999999999996,
+      "ten_year": 5.08,
+      "ten_year_date": "2026-12-03",
+      "real_yield_10y": 2.95,
+      "real_yield_10y_date": "2026-12-03",
+      "real_yield_13w_delta": 0.5300000000000002,
       "yield_curve_10y2y": 0.22,
-      "yield_curve_10y2y_date": "2026-12-03"
+      "yield_curve_10y2y_date": "2026-12-04"
     },
     "liquidity": {
       "m2_date": "2026-10-01",
@@ -40,11 +40,11 @@
     "dollar_risk": {
       "dollar_index_date": "2026-11-27",
       "dollar_index_13w_change": 0.044128780382642674,
-      "vix": 18.38,
-      "vix_date": "2026-12-02",
+      "vix": 18.46,
+      "vix_date": "2026-12-03",
       "high_yield_oas": 3.48,
-      "high_yield_oas_date": "2026-12-02",
-      "high_yield_oas_13w_delta": 0.8199999999999998
+      "high_yield_oas_date": "2026-12-03",
+      "high_yield_oas_13w_delta": 0.8300000000000001
     },
     "debt": {
       "gross_debt_gdp": 121.18773,
@@ -72,7 +72,7 @@
       "name": "Real-rate pressure",
       "score": -2,
       "stance": "hostile",
-      "detail": "10年期实际收益率 2.91% / 10Y real yield 2.91%; 13周变化 0.46百分点 / 13w delta 0.46 pp"
+      "detail": "10年期实际收益率 2.95% / 10Y real yield 2.95%; 13周变化 0.53百分点 / 13w delta 0.53 pp"
     },
     {
       "name": "Dollar pressure",
@@ -84,7 +84,7 @@
       "name": "Risk appetite",
       "score": -1,
       "stance": "hostile",
-      "detail": "VIX 18.38; 高收益债利差13周变化 0.82百分点 / HY OAS 13w delta 0.82 pp"
+      "detail": "VIX 18.46; 高收益债利差13周变化 0.83百分点 / HY OAS 13w delta 0.83 pp"
     },
     {
       "name": "BTC trend",
@@ -142,74 +142,74 @@
     },
     "DGS10": {
       "0": {
-        "correlation": 0.01879656484906966,
-        "pairs": 3229
+        "correlation": 0.01877830186978075,
+        "pairs": 3230
       },
       "30": {
-        "correlation": 0.036669752871842494,
-        "pairs": 3229
+        "correlation": 0.03666788120906372,
+        "pairs": 3230
       },
       "60": {
-        "correlation": -0.0559735664294073,
-        "pairs": 3229
+        "correlation": -0.05597512315429205,
+        "pairs": 3230
       },
       "90": {
-        "correlation": -0.016052573071574348,
-        "pairs": 3229
+        "correlation": -0.016054429656224847,
+        "pairs": 3230
       }
     },
     "DFII10": {
       "0": {
-        "correlation": -0.014166388679819363,
-        "pairs": 3229
+        "correlation": -0.014247299625752548,
+        "pairs": 3230
       },
       "30": {
-        "correlation": 0.043261580591055296,
-        "pairs": 3229
+        "correlation": 0.04324916550572108,
+        "pairs": 3230
       },
       "60": {
-        "correlation": -0.04710462392657591,
-        "pairs": 3229
+        "correlation": -0.04710812023580096,
+        "pairs": 3230
       },
       "90": {
-        "correlation": -0.028558048317374293,
-        "pairs": 3229
+        "correlation": -0.02856396372643019,
+        "pairs": 3230
       }
     },
     "T10YIE": {
       "0": {
-        "correlation": 0.05630776068193909,
-        "pairs": 3230
+        "correlation": 0.05678308015169418,
+        "pairs": 3231
       },
       "30": {
-        "correlation": -0.004656715679370557,
-        "pairs": 3230
+        "correlation": -0.004650011729224417,
+        "pairs": 3231
       },
       "60": {
-        "correlation": -0.02339161378683249,
-        "pairs": 3230
+        "correlation": -0.023382950874187007,
+        "pairs": 3231
       },
       "90": {
-        "correlation": 0.017565118502325606,
-        "pairs": 3230
+        "correlation": 0.01757119866266306,
+        "pairs": 3231
       }
     },
     "T10Y2Y": {
       "0": {
-        "correlation": 0.0053345336208168,
-        "pairs": 3230
+        "correlation": 0.005312765146519533,
+        "pairs": 3231
       },
       "30": {
-        "correlation": 0.00878563274309829,
-        "pairs": 3230
+        "correlation": 0.00878543578319728,
+        "pairs": 3231
       },
       "60": {
-        "correlation": -0.03656149072374752,
-        "pairs": 3230
+        "correlation": -0.03656169599663508,
+        "pairs": 3231
       },
       "90": {
-        "correlation": -0.00014974247587131167,
-        "pairs": 3230
+        "correlation": -0.00014996728911941678,
+        "pairs": 3231
       }
     },
     "M2SL": {
@@ -268,37 +268,37 @@
     },
     "VIXCLS": {
       "0": {
-        "correlation": -0.00636105122141679,
-        "pairs": 3282
+        "correlation": -0.006366192137005375,
+        "pairs": 3283
       },
       "30": {
-        "correlation": -0.012868226087818133,
-        "pairs": 3282
+        "correlation": -0.01286870748390005,
+        "pairs": 3283
       },
       "60": {
-        "correlation": -0.019177576133859932,
-        "pairs": 3282
+        "correlation": -0.019178096364255666,
+        "pairs": 3283
       },
       "90": {
-        "correlation": 0.01743457682575147,
-        "pairs": 3282
+        "correlation": 0.017434007482885955,
+        "pairs": 3283
       }
     },
     "BAMLH0A0HYM2": {
       "0": {
-        "correlation": -0.13905235261531448,
+        "correlation": -0.13929803282863334,
         "pairs": 785
       },
       "30": {
-        "correlation": -0.03508375021633504,
+        "correlation": -0.03513939486703132,
         "pairs": 785
       },
       "60": {
-        "correlation": -0.03470938774930876,
+        "correlation": -0.034710288874477524,
         "pairs": 785
       },
       "90": {
-        "correlation": -0.04751724280789237,
+        "correlation": -0.04753523734879492,
         "pairs": 785
       }
     },
