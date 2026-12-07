@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T03:51:54+00:00",
+  "generated_at": "2026-12-07T04:09:45+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -52,7 +52,7 @@
           "name": "BTC trend",
           "score": -1,
           "stance": "hostile",
-          "detail": "价格 $45,185 / Price $45,185; 200日均线 $71,025 / 200d MA $71,025"
+          "detail": "价格 $43,020 / Price $43,020; 200日均线 $70,857 / 200d MA $70,857"
         },
         {
           "name": "Fiscal pressure",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 1,
-          "detail": "RSI14 11.7"
+          "detail": "RSI14 22.4"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-42.0% from 30d high"
+          "detail": "-37.9% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 193.9 days old"
+          "detail": "snapshot is 194.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-06",
-    "price": 44132.57,
-    "ma95": 75020.36589473684,
-    "ma200": 70666.49005,
+    "date": "2026-12-07",
+    "price": 47230.09,
+    "ma95": 74685.88210526315,
+    "ma200": 70526.19395,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 11.698259351185712,
-    "atr14": 3820.5185714285703,
-    "high_30d": 76152.43,
+    "rsi14": 22.414030234166574,
+    "atr14": 3830.4828571428566,
+    "high_30d": 76094.99,
     "low_30d": 40810.66,
-    "drawdown_from_30d_high": -0.42047062713560157
+    "drawdown_from_30d_high": -0.3793272066925826
   },
   "market_structure": {
     "schema_version": 1,
