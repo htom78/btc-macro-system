@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T07:36:45+00:00",
+  "generated_at": "2026-12-10T11:12:46+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.89% / 10Y real yield 2.89%; 13周变化 0.46百分点 / 13w delta 0.46 pp"
+          "detail": "10年期实际收益率 2.88% / 10Y real yield 2.88%; 13周变化 0.45百分点 / 13w delta 0.45 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,13 +46,13 @@
           "name": "Risk appetite",
           "score": -1,
           "stance": "hostile",
-          "detail": "VIX 23.26; 高收益债利差13周变化 0.95百分点 / HY OAS 13w delta 0.95 pp"
+          "detail": "VIX 21.83; 高收益债利差13周变化 0.93百分点 / HY OAS 13w delta 0.93 pp"
         },
         {
           "name": "BTC trend",
           "score": -1,
           "stance": "hostile",
-          "detail": "价格 $47,490 / Price $47,490; 200日均线 $70,551 / 200d MA $70,551"
+          "detail": "价格 $47,253 / Price $47,253; 200日均线 $70,410 / 200d MA $70,410"
         },
         {
           "name": "Fiscal pressure",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 25.3"
+          "detail": "RSI14 28.6"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-35.9% from 30d high"
+          "detail": "-35.5% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 197.1 days old"
+          "detail": "snapshot is 198.2 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-09",
-    "price": 48268.51,
-    "ma95": 74014.45494736842,
-    "ma200": 70244.8143,
+    "date": "2026-12-10",
+    "price": 48177.1,
+    "ma95": 73742.15736842106,
+    "ma200": 70133.5527,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 25.25539132225059,
-    "atr14": 3782.8807142857145,
-    "high_30d": 75340.23,
+    "rsi14": 28.614056962423078,
+    "atr14": 4055.4135714285717,
+    "high_30d": 74724.13,
     "low_30d": 40810.66,
-    "drawdown_from_30d_high": -0.35932621920586116
+    "drawdown_from_30d_high": -0.35526716737953323
   },
   "market_structure": {
     "schema_version": 1,
