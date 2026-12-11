@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T11:12:46+00:00",
+  "generated_at": "2026-12-11T12:01:06+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -16,7 +16,7 @@
       "en": "Macro liquidity",
       "score": -4,
       "stance": "hostile",
-      "detail": "macro score -6; regime hostile",
+      "detail": "macro score -5; regime hostile",
       "inputs": [
         {
           "name": "USD liquidity",
@@ -26,15 +26,15 @@
         },
         {
           "name": "Inflation constraint",
-          "score": -2,
+          "score": -1,
           "stance": "hostile",
-          "detail": "CPI同比 4.1% / CPI YoY 4.1%; 3个月年化 5.7% / 3m annualized 5.7%"
+          "detail": "CPI同比 3.7% / CPI YoY 3.7%; 3个月年化 3.7% / 3m annualized 3.7%"
         },
         {
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.88% / 10Y real yield 2.88%; 13周变化 0.45百分点 / 13w delta 0.45 pp"
+          "detail": "10年期实际收益率 2.81% / 10Y real yield 2.81%; 13周变化 0.35百分点 / 13w delta 0.35 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": -1,
           "stance": "hostile",
-          "detail": "VIX 21.83; 高收益债利差13周变化 0.93百分点 / HY OAS 13w delta 0.93 pp"
+          "detail": "VIX 20.73; 高收益债利差13周变化 0.94百分点 / HY OAS 13w delta 0.94 pp"
         },
         {
           "name": "BTC trend",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 28.6"
+          "detail": "RSI14 28.1"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-35.5% from 30d high"
+          "detail": "-36.7% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 198.2 days old"
+          "detail": "snapshot is 199.3 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-10",
-    "price": 48177.1,
-    "ma95": 73742.15736842106,
-    "ma200": 70133.5527,
+    "date": "2026-12-11",
+    "price": 46917.66,
+    "ma95": 73389.86915789473,
+    "ma200": 69975.4303,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 28.614056962423078,
-    "atr14": 4055.4135714285717,
-    "high_30d": 74724.13,
+    "rsi14": 28.05895962734499,
+    "atr14": 3959.7514285714283,
+    "high_30d": 74118.97,
     "low_30d": 40810.66,
-    "drawdown_from_30d_high": -0.35526716737953323
+    "drawdown_from_30d_high": -0.3669952510133371
   },
   "market_structure": {
     "schema_version": 1,
