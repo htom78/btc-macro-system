@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T16:42:30+00:00",
+  "generated_at": "2026-12-16T10:11:54+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.79% / 10Y real yield 2.79%; 13周变化 0.19百分点 / 13w delta 0.19 pp"
+          "detail": "10年期实际收益率 2.78% / 10Y real yield 2.78%; 13周变化 0.18百分点 / 13w delta 0.18 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": -1,
           "stance": "hostile",
-          "detail": "VIX 24.61; 高收益债利差13周变化 1.15百分点 / HY OAS 13w delta 1.15 pp"
+          "detail": "VIX 24.61; 高收益债利差13周变化 1.14百分点 / HY OAS 13w delta 1.14 pp"
         },
         {
           "name": "BTC trend",
@@ -88,7 +88,7 @@
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-31.8% from 30d high"
+          "detail": "-32.8% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 203.5 days old"
+          "detail": "snapshot is 204.2 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-15",
-    "price": 44777.45,
-    "ma95": 72076.02757894737,
-    "ma200": 69418.664,
+    "date": "2026-12-16",
+    "price": 43967.45,
+    "ma95": 71719.86915789473,
+    "ma200": 69266.94955,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 26.324770081093817,
-    "atr14": 3959.7221428571434,
-    "high_30d": 65626.98,
+    "rsi14": 26.291193445099708,
+    "atr14": 3950.770714285715,
+    "high_30d": 65383.29,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.31769753842093607
+    "drawdown_from_30d_high": -0.3275430159601942
   },
   "market_structure": {
     "schema_version": 1,
