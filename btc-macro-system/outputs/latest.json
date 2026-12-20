@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:01:06.950445+00:00",
+  "generated_at": "2026-12-20T01:50:39.641771+00:00",
   "start_date": "2014-01-01",
   "fetch_errors": {},
   "indicators": {
@@ -22,11 +22,11 @@
     "policy_rates": {
       "fedfunds": null,
       "fedfunds_date": null,
-      "ten_year": null,
-      "ten_year_date": null,
-      "real_yield_10y": 2.86,
-      "real_yield_10y_date": "2026-12-17",
-      "real_yield_13w_delta": 0.25,
+      "ten_year": 4.99,
+      "ten_year_date": "2026-12-17",
+      "real_yield_10y": null,
+      "real_yield_10y_date": null,
+      "real_yield_13w_delta": null,
       "yield_curve_10y2y": null,
       "yield_curve_10y2y_date": null
     },
@@ -70,9 +70,9 @@
     },
     {
       "name": "Real-rate pressure",
-      "score": -2,
-      "stance": "hostile",
-      "detail": "10年期实际收益率 2.86% / 10Y real yield 2.86%; 13周变化 0.25百分点 / 13w delta 0.25 pp"
+      "score": 0,
+      "stance": "mixed",
+      "detail": "10年期实际收益率 n/a% / 10Y real yield n/a%; 13周变化 n/a百分点 / 13w delta n/a pp"
     },
     {
       "name": "Dollar pressure",
@@ -100,7 +100,7 @@
     }
   ],
   "regime": {
-    "score": -6,
+    "score": -4,
     "label": "hostile"
   },
   "correlations": {
@@ -122,21 +122,21 @@
         "pairs": 153
       }
     },
-    "DFII10": {
+    "DGS10": {
       "0": {
-        "correlation": -0.013116028189853517,
+        "correlation": 0.019842669991157635,
         "pairs": 3240
       },
       "30": {
-        "correlation": 0.0442767013311554,
+        "correlation": 0.0379571198034193,
         "pairs": 3240
       },
       "60": {
-        "correlation": -0.0464213866332532,
+        "correlation": -0.0554301151001402,
         "pairs": 3240
       },
       "90": {
-        "correlation": -0.028353008021206053,
+        "correlation": -0.016292822530763827,
         "pairs": 3240
       }
     },
