@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T02:00:26+00:00",
+  "generated_at": "2026-12-22T03:50:02+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -20,33 +20,33 @@
       "inputs": [
         {
           "name": "USD liquidity",
-          "score": 0,
-          "stance": "mixed",
-          "detail": "n/a"
+          "score": 1,
+          "stance": "supportive",
+          "detail": "M2 3个月年化 6.3% / M2 3m annualized 6.3%; 联储资产负债表13周 0.0% / Fed balance sheet 13w 0.0%"
         },
         {
           "name": "Inflation constraint",
-          "score": 0,
-          "stance": "mixed",
-          "detail": "CPI同比 n/a / CPI YoY n/a; 3个月年化 n/a / 3m annualized n/a"
+          "score": -1,
+          "stance": "hostile",
+          "detail": "CPI同比 3.7% / CPI YoY 3.7%; 3个月年化 3.7% / 3m annualized 3.7%"
         },
         {
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.86% / 10Y real yield 2.86%; 13周变化 0.25百分点 / 13w delta 0.25 pp"
+          "detail": "10年期实际收益率 2.84% / 10Y real yield 2.84%; 13周变化 0.16百分点 / 13w delta 0.16 pp"
         },
         {
           "name": "Dollar pressure",
-          "score": 0,
-          "stance": "mixed",
-          "detail": "广义美元13周 n/a / Broad dollar 13w n/a"
+          "score": -1,
+          "stance": "hostile",
+          "detail": "广义美元13周 5.3% / Broad dollar 13w 5.3%"
         },
         {
           "name": "Risk appetite",
-          "score": -1,
-          "stance": "hostile",
-          "detail": "VIX n/a; 高收益债利差13周变化 1.01百分点 / HY OAS 13w delta 1.01 pp"
+          "score": 0,
+          "stance": "mixed",
+          "detail": "VIX 17.39; 高收益债利差13周变化 0.97百分点 / HY OAS 13w delta 0.97 pp"
         },
         {
           "name": "BTC trend",
@@ -58,7 +58,7 @@
           "name": "Fiscal pressure",
           "score": 0,
           "stance": "mixed",
-          "detail": "公众持有债务/GDP n/a% / Public debt/GDP n/a%; 利息支出/GDP n/a% / interest outlays/GDP n/a%; 长期支撑硬通货叙事，但短期会放大利率压力 / structural BTC narrative support, but rate pressure risk"
+          "detail": "公众持有债务/GDP 98.15% / Public debt/GDP 98.15%; 利息支出/GDP 3.94% / interest outlays/GDP 3.94%; 长期支撑硬通货叙事，但短期会放大利率压力 / structural BTC narrative support, but rate pressure risk"
         }
       ]
     },
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 45.6"
+          "detail": "RSI14 45.4"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-28.6% from 30d high"
+          "detail": "-29.1% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 208.8 days old"
+          "detail": "snapshot is 209.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-21",
-    "price": 46061.73,
-    "ma95": 70108.70589473684,
-    "ma200": 68719.94099999999,
+    "date": "2026-12-22",
+    "price": 45734.71,
+    "ma95": 69727.58936842106,
+    "ma200": 68638.12585,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 45.60632423325703,
-    "atr14": 2296.6878571428583,
+    "rsi14": 45.419575311702836,
+    "atr14": 2321.3292857142874,
     "high_30d": 64533.96,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.28624045386336117
+    "drawdown_from_30d_high": -0.29130786333273206
   },
   "market_structure": {
     "schema_version": 1,
