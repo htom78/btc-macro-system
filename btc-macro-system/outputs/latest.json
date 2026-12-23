@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:50:02.510740+00:00",
+  "generated_at": "2026-12-23T03:15:51.419114+00:00",
   "start_date": "2014-01-01",
   "fetch_errors": {},
   "indicators": {
@@ -16,35 +16,35 @@
       "cpi_date": "2026-11-01",
       "cpi_yoy": 0.03732507237058669,
       "cpi_3m_annualized": 0.037200159070821304,
-      "breakeven_10y": 2.15,
-      "breakeven_10y_date": "2026-12-21"
+      "breakeven_10y": 2.16,
+      "breakeven_10y_date": "2026-12-22"
     },
     "policy_rates": {
       "fedfunds": 3.88,
       "fedfunds_date": "2026-11-01",
-      "ten_year": 4.98,
-      "ten_year_date": "2026-12-18",
-      "real_yield_10y": 2.84,
-      "real_yield_10y_date": "2026-12-18",
-      "real_yield_13w_delta": 0.1599999999999997,
-      "yield_curve_10y2y": 0.16,
-      "yield_curve_10y2y_date": "2026-12-21"
+      "ten_year": 5.02,
+      "ten_year_date": "2026-12-21",
+      "real_yield_10y": 2.87,
+      "real_yield_10y_date": "2026-12-21",
+      "real_yield_13w_delta": 0.25,
+      "yield_curve_10y2y": 0.17,
+      "yield_curve_10y2y_date": "2026-12-22"
     },
     "liquidity": {
-      "m2_date": "2026-10-01",
-      "m2_yoy": 0.05893417210020213,
-      "m2_3m_annualized": 0.06277920144330484,
+      "m2_date": "2026-11-01",
+      "m2_yoy": 0.061573167005194884,
+      "m2_3m_annualized": 0.056540832206538605,
       "fed_balance_sheet_date": "2026-12-16",
       "fed_balance_sheet_13w_change": 0.00046408919050167086
     },
     "dollar_risk": {
       "dollar_index_date": "2026-12-18",
       "dollar_index_13w_change": 0.05327105853490788,
-      "vix": 17.39,
-      "vix_date": "2026-12-18",
-      "high_yield_oas": 3.65,
-      "high_yield_oas_date": "2026-12-18",
-      "high_yield_oas_13w_delta": 0.9699999999999998
+      "vix": 17.0,
+      "vix_date": "2026-12-21",
+      "high_yield_oas": 3.57,
+      "high_yield_oas_date": "2026-12-21",
+      "high_yield_oas_13w_delta": 0.9099999999999997
     },
     "debt": {
       "gross_debt_gdp": 121.52583,
@@ -60,7 +60,7 @@
       "name": "USD liquidity",
       "score": 1,
       "stance": "supportive",
-      "detail": "M2 3个月年化 6.3% / M2 3m annualized 6.3%; 联储资产负债表13周 0.0% / Fed balance sheet 13w 0.0%"
+      "detail": "M2 3个月年化 5.7% / M2 3m annualized 5.7%; 联储资产负债表13周 0.0% / Fed balance sheet 13w 0.0%"
     },
     {
       "name": "Inflation constraint",
@@ -72,7 +72,7 @@
       "name": "Real-rate pressure",
       "score": -2,
       "stance": "hostile",
-      "detail": "10年期实际收益率 2.84% / 10Y real yield 2.84%; 13周变化 0.16百分点 / 13w delta 0.16 pp"
+      "detail": "10年期实际收益率 2.87% / 10Y real yield 2.87%; 13周变化 0.25百分点 / 13w delta 0.25 pp"
     },
     {
       "name": "Dollar pressure",
@@ -84,7 +84,7 @@
       "name": "Risk appetite",
       "score": 0,
       "stance": "mixed",
-      "detail": "VIX 17.39; 高收益债利差13周变化 0.97百分点 / HY OAS 13w delta 0.97 pp"
+      "detail": "VIX 17.00; 高收益债利差13周变化 0.91百分点 / HY OAS 13w delta 0.91 pp"
     },
     {
       "name": "BTC trend",
@@ -142,92 +142,92 @@
     },
     "DGS10": {
       "0": {
-        "correlation": 0.019844433699171608,
-        "pairs": 3241
+        "correlation": 0.019835657205436556,
+        "pairs": 3242
       },
       "30": {
-        "correlation": 0.037958714196962055,
-        "pairs": 3241
+        "correlation": 0.03794852783372749,
+        "pairs": 3242
       },
       "60": {
-        "correlation": -0.055427726253297144,
-        "pairs": 3241
+        "correlation": -0.05543034244483221,
+        "pairs": 3242
       },
       "90": {
-        "correlation": -0.01629058782921368,
-        "pairs": 3241
+        "correlation": -0.016297040637499982,
+        "pairs": 3242
       }
     },
     "DFII10": {
       "0": {
-        "correlation": -0.013111581652341879,
-        "pairs": 3241
+        "correlation": -0.013116566784527614,
+        "pairs": 3242
       },
       "30": {
-        "correlation": 0.04427934218873247,
-        "pairs": 3241
+        "correlation": 0.044271095330601334,
+        "pairs": 3242
       },
       "60": {
-        "correlation": -0.046415672757108124,
-        "pairs": 3241
+        "correlation": -0.04641907418542736,
+        "pairs": 3242
       },
       "90": {
-        "correlation": -0.028347608541099484,
-        "pairs": 3241
+        "correlation": -0.02835239775819336,
+        "pairs": 3242
       }
     },
     "T10YIE": {
       "0": {
-        "correlation": 0.056386178441465706,
-        "pairs": 3242
+        "correlation": 0.05638197528142815,
+        "pairs": 3243
       },
       "30": {
-        "correlation": -0.0039795484475698825,
-        "pairs": 3242
+        "correlation": -0.003982567782862903,
+        "pairs": 3243
       },
       "60": {
-        "correlation": -0.023610532024171297,
-        "pairs": 3242
+        "correlation": -0.02361350011772671,
+        "pairs": 3243
       },
       "90": {
-        "correlation": 0.016770442494730836,
-        "pairs": 3242
+        "correlation": 0.016766566805346255,
+        "pairs": 3243
       }
     },
     "T10Y2Y": {
       "0": {
-        "correlation": 0.005150717619778271,
-        "pairs": 3242
+        "correlation": 0.005147828772750855,
+        "pairs": 3243
       },
       "30": {
-        "correlation": 0.006554165062629577,
-        "pairs": 3242
+        "correlation": 0.006551332112890972,
+        "pairs": 3243
       },
       "60": {
-        "correlation": -0.03780314569887228,
-        "pairs": 3242
+        "correlation": -0.03780561463519288,
+        "pairs": 3243
       },
       "90": {
-        "correlation": -0.00018869945982793448,
-        "pairs": 3242
+        "correlation": -0.0001918597220252079,
+        "pairs": 3243
       }
     },
     "M2SL": {
       "0": {
-        "correlation": 0.029829300550705824,
-        "pairs": 153
+        "correlation": 0.030278619823755522,
+        "pairs": 154
       },
       "30": {
-        "correlation": 0.07796049863892256,
-        "pairs": 153
+        "correlation": 0.0787107699597991,
+        "pairs": 154
       },
       "60": {
-        "correlation": 0.07958108933078971,
-        "pairs": 153
+        "correlation": 0.08033924243086711,
+        "pairs": 154
       },
       "90": {
-        "correlation": 0.0561883385971019,
-        "pairs": 153
+        "correlation": 0.056355196087733414,
+        "pairs": 154
       }
     },
     "WALCL": {
@@ -268,37 +268,37 @@
     },
     "VIXCLS": {
       "0": {
-        "correlation": -0.00880150058763697,
-        "pairs": 3294
+        "correlation": -0.008798823996609108,
+        "pairs": 3295
       },
       "30": {
-        "correlation": -0.021925434305084316,
-        "pairs": 3294
+        "correlation": -0.021922657452821043,
+        "pairs": 3295
       },
       "60": {
-        "correlation": -0.018528797146097516,
-        "pairs": 3294
+        "correlation": -0.01852583465387364,
+        "pairs": 3295
       },
       "90": {
-        "correlation": 0.016509998616112777,
-        "pairs": 3294
+        "correlation": 0.01651265747286018,
+        "pairs": 3295
       }
     },
     "BAMLH0A0HYM2": {
       "0": {
-        "correlation": -0.14388041008951996,
+        "correlation": -0.14384505537676223,
         "pairs": 783
       },
       "30": {
-        "correlation": -0.07222868777577766,
+        "correlation": -0.07276913485820527,
         "pairs": 783
       },
       "60": {
-        "correlation": -0.02477911126166593,
+        "correlation": -0.025031017077874765,
         "pairs": 783
       },
       "90": {
-        "correlation": -0.04840077927944896,
+        "correlation": -0.048502819326577205,
         "pairs": 783
       }
     },
