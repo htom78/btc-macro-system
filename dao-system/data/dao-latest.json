@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T03:15:51+00:00",
+  "generated_at": "2026-12-24T03:09:27+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -2,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.87% / 10Y real yield 2.87%; 13周变化 0.25百分点 / 13w delta 0.25 pp"
+          "detail": "10年期实际收益率 2.86% / 10Y real yield 2.86%; 13周变化 0.23百分点 / 13w delta 0.23 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": 0,
           "stance": "mixed",
-          "detail": "VIX 17.00; 高收益债利差13周变化 0.91百分点 / HY OAS 13w delta 0.91 pp"
+          "detail": "VIX 17.35; 高收益债利差13周变化 0.90百分点 / HY OAS 13w delta 0.90 pp"
         },
         {
           "name": "BTC trend",
@@ -58,7 +58,7 @@
           "name": "Fiscal pressure",
           "score": 0,
           "stance": "mixed",
-          "detail": "公众持有债务/GDP 98.15% / Public debt/GDP 98.15%; 利息支出/GDP 3.94% / interest outlays/GDP 3.94%; 长期支撑硬通货叙事，但短期会放大利率压力 / structural BTC narrative support, but rate pressure risk"
+          "detail": "公众持有债务/GDP 98.12% / Public debt/GDP 98.12%; 利息支出/GDP 3.94% / interest outlays/GDP 3.94%; 长期支撑硬通货叙事，但短期会放大利率压力 / structural BTC narrative support, but rate pressure risk"
         }
       ]
     },
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 40.4"
+          "detail": "RSI14 50.7"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-24.0% from 30d high"
+          "detail": "-24.3% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 210.9 days old"
+          "detail": "snapshot is 211.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-23",
-    "price": 47229.85,
-    "ma95": 69393.2487368421,
-    "ma200": 68581.2312,
+    "date": "2026-12-24",
+    "price": 47064.12,
+    "ma95": 69031.95905263159,
+    "ma200": 68498.90315,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 40.41522458278627,
-    "atr14": 2392.8292857142874,
+    "rsi14": 50.66828062368406,
+    "atr14": 2189.040000000002,
     "high_30d": 62140.28,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.23994790496598983
+    "drawdown_from_30d_high": -0.24261493511133192
   },
   "market_structure": {
     "schema_version": 1,
