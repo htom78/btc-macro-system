@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T03:09:27+00:00",
+  "generated_at": "2026-12-25T03:00:06+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": 0,
           "stance": "mixed",
-          "detail": "VIX 17.35; 高收益债利差13周变化 0.90百分点 / HY OAS 13w delta 0.90 pp"
+          "detail": "VIX 15.68; 高收益债利差13周变化 0.82百分点 / HY OAS 13w delta 0.82 pp"
         },
         {
           "name": "BTC trend",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 50.7"
+          "detail": "RSI14 57.7"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-24.3% from 30d high"
+          "detail": "-20.6% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 211.9 days old"
+          "detail": "snapshot is 212.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-24",
-    "price": 47064.12,
-    "ma95": 69031.95905263159,
-    "ma200": 68498.90315,
+    "date": "2026-12-25",
+    "price": 49346.93,
+    "ma95": 68662.16136842106,
+    "ma200": 68440.90905,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 50.66828062368406,
-    "atr14": 2189.040000000002,
+    "rsi14": 57.67967936739365,
+    "atr14": 2292.955714285716,
     "high_30d": 62140.28,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.24261493511133192
+    "drawdown_from_30d_high": -0.20587853804327882
   },
   "market_structure": {
     "schema_version": 1,
