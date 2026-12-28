@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T02:27:34+00:00",
+  "generated_at": "2026-12-28T02:46:23+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 55.0"
+          "detail": "RSI14 59.2"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-20.0% from 30d high"
+          "detail": "-21.1% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 214.9 days old"
+          "detail": "snapshot is 215.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-27",
-    "price": 49178.12,
-    "ma95": 67908.81368421053,
-    "ma200": 68320.27440000001,
+    "date": "2026-12-28",
+    "price": 48465.43,
+    "ma95": 67531.45505263159,
+    "ma200": 68245.13925,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 54.9627880305095,
-    "atr14": 2301.223571428573,
+    "rsi14": 59.169982907117614,
+    "atr14": 2236.292142857144,
     "high_30d": 61437.66,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.19954438368909233
+    "drawdown_from_30d_high": -0.2111445976295322
   },
   "market_structure": {
     "schema_version": 1,
