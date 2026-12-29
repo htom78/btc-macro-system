@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:46:23+00:00",
+  "generated_at": "2026-12-29T04:37:47+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
-    "score": -9,
+    "score": -8,
     "confidence": "medium-low",
     "action": "核心仓不动，战术仓暂停买回，等待 ETF/趋势修复。",
     "score_formula": "天 + 地 + 人"
@@ -14,15 +14,15 @@
       "id": "heaven",
       "name": "天",
       "en": "Macro liquidity",
-      "score": -4,
+      "score": -3,
       "stance": "hostile",
-      "detail": "macro score -4; regime hostile",
+      "detail": "macro score -3; regime hostile",
       "inputs": [
         {
           "name": "USD liquidity",
           "score": 1,
           "stance": "supportive",
-          "detail": "M2 3个月年化 5.7% / M2 3m annualized 5.7%; 联储资产负债表13周 0.0% / Fed balance sheet 13w 0.0%"
+          "detail": "M2 3个月年化 5.7% / M2 3m annualized 5.7%; 联储资产负债表13周 0.2% / Fed balance sheet 13w 0.2%"
         },
         {
           "name": "Inflation constraint",
@@ -32,21 +32,21 @@
         },
         {
           "name": "Real-rate pressure",
-          "score": -2,
+          "score": -1,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.86% / 10Y real yield 2.86%; 13周变化 0.23百分点 / 13w delta 0.23 pp"
+          "detail": "10年期实际收益率 2.87% / 10Y real yield 2.87%; 13周变化 0.02百分点 / 13w delta 0.02 pp"
         },
         {
           "name": "Dollar pressure",
           "score": -1,
           "stance": "hostile",
-          "detail": "广义美元13周 5.3% / Broad dollar 13w 5.3%"
+          "detail": "广义美元13周 4.0% / Broad dollar 13w 4.0%"
         },
         {
           "name": "Risk appetite",
           "score": 0,
           "stance": "mixed",
-          "detail": "VIX 15.68; 高收益债利差13周变化 0.82百分点 / HY OAS 13w delta 0.82 pp"
+          "detail": "VIX 14.82; 高收益债利差13周变化 0.73百分点 / HY OAS 13w delta 0.73 pp"
         },
         {
           "name": "BTC trend",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 59.2"
+          "detail": "RSI14 68.4"
         },
         {
           "name": "30d drawdown",
           "score": 1,
-          "detail": "-21.1% from 30d high"
+          "detail": "-20.1% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 215.9 days old"
+          "detail": "snapshot is 216.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-28",
-    "price": 48465.43,
-    "ma95": 67531.45505263159,
-    "ma200": 68245.13925,
+    "date": "2026-12-29",
+    "price": 49103.02,
+    "ma95": 67168.39168421052,
+    "ma200": 68175.45765,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 59.169982907117614,
-    "atr14": 2236.292142857144,
+    "rsi14": 68.3740199706935,
+    "atr14": 2157.916428571429,
     "high_30d": 61437.66,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.2111445976295322
+    "drawdown_from_30d_high": -0.200766760973644
   },
   "market_structure": {
     "schema_version": 1,
