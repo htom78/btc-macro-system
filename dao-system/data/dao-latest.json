@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:38:06+00:00",
+  "generated_at": "2027-01-01T03:44:35+00:00",
   "state": {
     "key": "defensive_pause",
     "label": "逆风防守",
@@ -22,7 +22,7 @@
           "name": "USD liquidity",
           "score": 1,
           "stance": "supportive",
-          "detail": "M2 3个月年化 5.7% / M2 3m annualized 5.7%; 联储资产负债表13周 0.2% / Fed balance sheet 13w 0.2%"
+          "detail": "M2 3个月年化 5.7% / M2 3m annualized 5.7%; 联储资产负债表13周 0.1% / Fed balance sheet 13w 0.1%"
         },
         {
           "name": "Inflation constraint",
@@ -34,7 +34,7 @@
           "name": "Real-rate pressure",
           "score": -1,
           "stance": "hostile",
-          "detail": "10年期实际收益率 2.89% / 10Y real yield 2.89%; 13周变化 -0.02百分点 / 13w delta -0.02 pp"
+          "detail": "10年期实际收益率 2.90% / 10Y real yield 2.90%; 13周变化 -0.03百分点 / 13w delta -0.03 pp"
         },
         {
           "name": "Dollar pressure",
@@ -46,7 +46,7 @@
           "name": "Risk appetite",
           "score": 0,
           "stance": "mixed",
-          "detail": "VIX 15.55; 高收益债利差13周变化 0.43百分点 / HY OAS 13w delta 0.43 pp"
+          "detail": "VIX 16.82; 高收益债利差13周变化 0.44百分点 / HY OAS 13w delta 0.44 pp"
         },
         {
           "name": "BTC trend",
@@ -83,12 +83,12 @@
         {
           "name": "RSI washout",
           "score": 0,
-          "detail": "RSI14 69.4"
+          "detail": "RSI14 62.0"
         },
         {
           "name": "30d drawdown",
           "score": 0,
-          "detail": "-16.0% from 30d high"
+          "detail": "-17.4% from 30d high"
         },
         {
           "name": "ETF flow",
@@ -118,24 +118,24 @@
         {
           "name": "mNAV staleness",
           "score": -1,
-          "detail": "snapshot is 218.9 days old"
+          "detail": "snapshot is 219.9 days old"
         }
       ]
     }
   ],
   "btc": {
     "source": "coinbase",
-    "date": "2026-12-31",
-    "price": 50967.9,
-    "ma95": 66441.70084210526,
-    "ma200": 68023.9904,
+    "date": "2027-01-01",
+    "price": 49220.0,
+    "ma95": 66063.92315789474,
+    "ma200": 67930.4457,
     "above_ma95": false,
     "above_ma200": false,
-    "rsi14": 69.44986544957166,
-    "atr14": 2145.7035714285716,
-    "high_30d": 60672.14,
+    "rsi14": 61.97181280024246,
+    "atr14": 2082.5092857142854,
+    "high_30d": 59565.32,
     "low_30d": 40787.96,
-    "drawdown_from_30d_high": -0.1599455697458504
+    "drawdown_from_30d_high": -0.17368025555809996
   },
   "market_structure": {
     "schema_version": 1,
